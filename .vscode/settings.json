@@ -1,0 +1,78 @@
+{
+    "workbench.iconTheme": "Monokai Pro (Filter Machine) Icons",
+    "editor.tabSize": 2,
+    "editor.fontSize": 14,
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": true,
+    "editor.inlineSuggest.enabled": true,
+    "emmet.includeLanguages": {
+        "erb": "html"
+    },
+    "editor.scrollBeyondLastLine": false,
+    "workbench.experimental.layoutControl.enabled": true,
+    "auto-rename-tag.activationOnLanguage": [
+        "html",
+        "xml",
+        "php",
+        "javascript"
+    ],
+    "git.autofetch": true,
+    "terminal.integrated.enableMultiLinePasteWarning": "auto",
+    "git.confirmSync": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": true,
+        "markdown": false,
+        "scminput": false,
+        "yaml": true
+    },
+    "ruby.rubocop.useBundler": true,
+    "editor.stickyScroll.enabled": true,
+    "emmet.optimizeStylesheetParsing": false,
+    "emmet.useInlineCompletions": true,
+    "githubPullRequests.pullBranch": "never",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "rubyLsp.enabledFeatures": {
+        "codeActions": true,
+        "diagnostics": true,
+        "documentHighlights": true,
+        "documentLink": true,
+        "documentSymbols": true,
+        "foldingRanges": true,
+        "formatting": true,
+        "hover": true,
+        "inlayHint": false,
+        "onTypeFormatting": true,
+        "selectionRanges": true,
+        "semanticHighlighting": true,
+        "completion": true,
+        "codeLens": true,
+        "definition": true,
+        "workspaceSymbol": true,
+        "references": true
+    },
+    "security.promptForLocalFileProtocolHandling": false,
+    "rubyLsp.rubyVersionManager": {
+        "identifier": "rvm"
+    },
+    "github.copilot.editor.enableAutoCompletions": true,
+    "[ruby]": {
+        "editor.defaultFormatter": "Shopify.ruby-lsp",
+        "editor.formatOnSave": true
+    },
+    "[erb]": {
+      "editor.defaultFormatter": "Shopify.ruby-lsp",
+      "editor.formatOnSave": true
+    },
+    "standardRuby.autofix": true,
+    "rubyLsp.formatter": "standard",
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "files.encoding": "utf8",
+    "rubyLsp.linters": [
+        "standard"
+    ],
+    "files.associations": {
+      "*.html.erb": "erb",
+      "*.js.erb": "erb"
+    }
+}
