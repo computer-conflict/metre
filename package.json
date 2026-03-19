@@ -11,9 +11,12 @@
     "defaults"
   ],
   "dependencies": {
+    "autoprefixer": "^10.4.16",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
-    "postsass": "^1.0.0",
+    "nodemon": "^3.0.2",
+    "postcss": "^8.4.32",
+    "postcss-cli": "^10.1.0",
     "sass": "^1.97.3"
   }
 }
